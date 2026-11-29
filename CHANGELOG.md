@@ -2,6 +2,10 @@
 
 All notable changes to `Database` will be documented in this file.
 
+## 5.0.2 - 2026-11-28
+
+- Added `.github/FUNDING.yml` to enable GitHub Sponsors
+
 ## 5.0.1 - 2026-11-27
 
 - Republished 5.0.0 with its release notes in the commit message; there are no code changes from 5.0.0
