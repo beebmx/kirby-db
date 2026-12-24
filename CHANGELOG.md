@@ -2,6 +2,12 @@
 
 All notable changes to `Database` will be documented in this file.
 
+## 5.1.0 - 2026-12-23
+
+- Added an AI skill in `.ai/skills/kirby-db`, with the setup, configuration, queries, models, tables, pagination and tests of the package
+- Fixed the `Kirby\Cms\App::extendOptions(): Argument #1 ($options) must be of type array, true given` error when a `DatabaseManager` without a default driver is created before Kirby loads the plugins
+- Fixed the Kirby 4 job of the GitHub workflow, where Composer blocked the `phpmailer/phpmailer` version that Kirby 4 requires
+
 ## 5.0.2 - 2026-11-28
 
 - Added `.github/FUNDING.yml` to enable GitHub Sponsors
